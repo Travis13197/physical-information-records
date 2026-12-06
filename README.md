@@ -21,9 +21,9 @@ This repository contains the manuscript, complete computational analysis, source
 
 **Figure 1.** Each curve uses the same sealed writer for both purposes and permits separate readouts. Its right endpoint is the greatest attainable sampling fidelity under those constraints. The three panels vary the carrier, the number of queried coordinates and the number of allowed messages. [Underlying coordinates](data/panel-values.json) · [Figure 2, common probability dial](paper/figures/common_dial_en.png) · [Figure 3, cat-box readout](paper/figures/cat_information.png)
 
-## 中文核心洞见
+## 核心洞见
 
-- **观察者创造了有来历的记录。** 一张底片可以忠实保留星位，也可能忠实保留一道划痕。曝光日志能把读数追溯到某次观测，另一架仪器独立取得的星光才提供了检验原判断的机会。
+- **观察者创造了有历史的记录。** 一张底片可以忠实保留星光位置，也可能忠实保留一道划痕。曝光日志能把读数追溯到某次观测，只有另一架仪器独立取得的星光才提供了检验原判断的机会。
 - **生成正确与预报准确是对同一份记忆的两种检验。** 前者固定制备，平均该制备可能留下的消息；后者固定消息，平均仍与它相容的制备。一比特反例的采样误差为零，最优预报相对全输入仍损失 **1/32**。两个后验矩的联合约束把这个例子推广到有限经典记忆。
 - **共识、相位和功各有自己的物理条件。** 复制更多指针可以扩大分支读数的可访问性，相位证据却需要相应的相干控制。热复位还要问究竟擦除哪一个位、控制器持有哪些相关信息。这些操作使“这份记录能为什么作证”成为可检验的问题。[中文网页简介](docs/paper-overview.zh-CN.md)
 
