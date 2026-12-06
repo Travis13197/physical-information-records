@@ -6,6 +6,8 @@
 
 [Read the preprint (PDF, 33 pages)](paper/Preprint.pdf) · [Read on GitHub](paper/Preprint.md) · [中文主稿](paper/Manuscript_ZH.pdf) · [Figure and table data](data/README.md) · [Reproduce the results](#reproduce-the-results)
 
+v1 preprint:https://www.alphaxiv.org/abs/2612.nature-information-observer-creator
+
 What does an observer create? A plate exposed to starlight acquires a history. Another observer can measure the image on a copy, but every faithful copy will also preserve a scratch at the star’s position. An independently acquired exposure can reveal the mistake. This paper asks how a source distinction becomes a physical record and how the record can remain evidence after contact with the source ends.
 
 This repository contains the manuscript, complete computational analysis, source data for the figures and tables, and the code for the prospective power calculations. The numerical results are analytic predictions, finite enumerations, optimizations or simulations under stated models. The molecular, thermal and quantum-device experiments are proposed tests.
