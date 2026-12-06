@@ -1,0 +1,85 @@
+{
+  "mode": "full",
+  "python": "3.12.8",
+  "numpy": "2.4.3",
+  "scipy": "1.17.1",
+  "matplotlib": "3.10.8",
+  "steps": {
+    "check_revision": {
+      "exit_code": 0,
+      "seconds": 3.422
+    },
+    "verify_supplement_certificates": {
+      "exit_code": 0,
+      "seconds": 0.312
+    },
+    "verify_common_dial": {
+      "exit_code": 0,
+      "seconds": 4.219
+    },
+    "verify_cat_information": {
+      "exit_code": 0,
+      "seconds": 0.469
+    },
+    "independent_verify": {
+      "exit_code": 0,
+      "seconds": 6.125
+    },
+    "independent_theory_check": {
+      "exit_code": 0,
+      "seconds": 0.093
+    },
+    "interface_closure_check": {
+      "exit_code": 0,
+      "seconds": 0.188
+    },
+    "independent_science_checks": {
+      "exit_code": 0,
+      "seconds": 1.812
+    },
+    "compute_frontier": {
+      "exit_code": 0,
+      "seconds": 10.391
+    },
+    "four_bit_three_messages": {
+      "exit_code": 0,
+      "seconds": 2.641
+    },
+    "check_partition_support": {
+      "exit_code": 0,
+      "seconds": 3.094
+    },
+    "protocol_power": {
+      "exit_code": 0,
+      "seconds": 3.953
+    },
+    "final_math_check": {
+      "exit_code": 0,
+      "seconds": 2.359
+    },
+    "check_figures": {
+      "exit_code": 0,
+      "seconds": 1.719
+    },
+    "render_figures": {
+      "exit_code": 0,
+      "seconds": 2.781
+    }
+  },
+  "datasets": [
+    "table-1.csv",
+    "four_bit_three_messages.json",
+    "protocol_power.json",
+    "panel-values.json"
+  ],
+  "pixel_comparisons": {
+    "cat_information.png": true,
+    "cat_information_science.png": true,
+    "cat_information_zh.png": true,
+    "common_dial_cn.png": true,
+    "common_dial_en.png": true,
+    "frontier.png": true,
+    "frontier_en.png": true
+  },
+  "status": "passed"
+}

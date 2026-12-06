@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "Please cite Chuanyang Liu's manuscript when using these calculations or figures."
+type: software
+title: "Computational companion to Some Thoughts on the Nature of Information: The Observer Is the Creator"
+authors:
+  - family-names: Liu
+    given-names: Chuanyang
+    affiliation: "National University of Defense Technology, Changsha, China"
+    email: liuchuanyang13@nudt.edu.cn
+keywords:
+  - physical information
+  - random access codes
+  - quantum measurement
+  - Brier loss
+  - thermodynamics of information
+preferred-citation:
+  type: unpublished
+  title: "Some Thoughts on the Nature of Information: The Observer Is the Creator"
+  authors:
+    - family-names: Liu
+      given-names: Chuanyang
+  year: 2026

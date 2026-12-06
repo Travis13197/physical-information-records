@@ -1,0 +1,447 @@
+{
+  "status": "model_design_only_no_observations",
+  "seed": 20261204,
+  "mc_repetitions": 50000,
+  "alpha_one_sided": 0.005,
+  "target_power": 0.9,
+  "python": "3.12.8",
+  "numpy": "2.4.3",
+  "scipy": "1.17.1",
+  "rows": [
+    {
+      "id": "asymmetric_j1",
+      "unit": "one preparation and shared external event, preselected j=1",
+      "design": "paired",
+      "count_per_population": 5120,
+      "n_wald": 328,
+      "n_bound_pre_cushion": 4053,
+      "declared_score_limits": [
+        [
+          -0.56,
+          0.24
+        ]
+      ],
+      "one_sided_radius": 0.01819738540036047,
+      "cells_per_population": 4,
+      "expected_per_cell_per_population": 1280.0,
+      "total_scored": 5120,
+      "expected_total_preparations": 5120,
+      "contrast": 0.022588235294117638,
+      "variance_factor": 0.01123565397923875,
+      "mean_by_population": [
+        0.022588235294117638
+      ],
+      "theoretical_support": [
+        [
+          [
+            -0.56,
+            0.014117647058823523
+          ],
+          [
+            0.0,
+            0.8588235294117648
+          ],
+          [
+            0.24,
+            0.12705882352941172
+          ]
+        ]
+      ],
+      "power_mc": 0.99818,
+      "power_mc_cp95": [
+        0.997765906616992,
+        0.9985344041984264
+      ]
+    },
+    {
+      "id": "half",
+      "unit": "one paired trial, random j",
+      "design": "paired",
+      "count_per_population": 1344,
+      "n_wald": 372,
+      "n_bound_pre_cushion": 1053,
+      "declared_score_limits": [
+        [
+          -0.0625,
+          0.4375
+        ]
+      ],
+      "one_sided_radius": 0.022198537174605442,
+      "cells_per_population": 8,
+      "expected_per_cell_per_population": 168.0,
+      "total_scored": 1344,
+      "expected_total_preparations": 1344,
+      "contrast": 0.03125,
+      "variance_factor": 0.0244140625,
+      "mean_by_population": [
+        0.03125
+      ],
+      "theoretical_support": [
+        [
+          [
+            -0.0625,
+            0.375
+          ],
+          [
+            0.0,
+            0.5
+          ],
+          [
+            0.4375,
+            0.125
+          ]
+        ]
+      ],
+      "power_mc": 0.98488,
+      "power_mc_cp95": [
+        0.983771771086111,
+        0.9859314020382736
+      ]
+    },
+    {
+      "id": "majority",
+      "unit": "one paired trial, random j",
+      "design": "paired",
+      "count_per_population": 256,
+      "n_wald": 100,
+      "n_bound_pre_cushion": 144,
+      "declared_score_limits": [
+        [
+          -0.140625,
+          0.609375
+        ]
+      ],
+      "one_sided_radius": 0.07629485768994043,
+      "cells_per_population": 24,
+      "expected_per_cell_per_population": 10.666666666666666,
+      "total_scored": 256,
+      "expected_total_preparations": 256,
+      "contrast": 0.14062499999999978,
+      "variance_factor": 0.13183593749999997,
+      "mean_by_population": [
+        0.14062499999999978
+      ],
+      "theoretical_support": [
+        [
+          [
+            -0.140625,
+            0.6250000000000003
+          ],
+          [
+            0.609375,
+            0.37499999999999967
+          ]
+        ]
+      ],
+      "power_mc": 0.9979,
+      "power_mc_cp95": [
+        0.9974583842138335,
+        0.9982820966134036
+      ]
+    },
+    {
+      "id": "history_brier_g1",
+      "unit": "one independent history preparation per arm",
+      "design": "independent_equal_arms",
+      "count_per_population": 233216,
+      "n_wald": 18500,
+      "n_bound_pre_cushion": 186531,
+      "declared_score_limits": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "one_sided_radius": 0.00476639261783507,
+      "cells_per_population": 4,
+      "expected_per_cell_per_population": 58304.0,
+      "total_scored": 466432,
+      "expected_total_preparations": 932864,
+      "contrast": 0.005952380952383929,
+      "variance_factor": 0.04405065597667559,
+      "mean_by_population": [
+        0.2142857142857164,
+        0.20833333333333248
+      ],
+      "theoretical_support": [
+        [
+          [
+            0.05132078828085,
+            0.25
+          ],
+          [
+            0.13645492859215,
+            0.42677669529663687
+          ],
+          [
+            0.39765880355589,
+            0.25
+          ],
+          [
+            0.59823894895887,
+            0.07322330470336313
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.125
+          ],
+          [
+            0.11111111111111,
+            0.25
+          ],
+          [
+            0.25,
+            0.5
+          ],
+          [
+            0.44444444444444,
+            0.125
+          ]
+        ]
+      ],
+      "power_mc": 0.99664,
+      "power_mc_cp95": [
+        0.996092810681632,
+        0.9971282069836178
+      ]
+    },
+    {
+      "id": "history_hard_g1",
+      "unit": "same history preparations as history_brier_g1 (minimum standalone N)",
+      "design": "independent_equal_arms",
+      "count_per_population": 4672,
+      "n_wald": 2515,
+      "n_bound_pre_cushion": 3736,
+      "declared_score_limits": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "one_sided_radius": 0.03367577253027966,
+      "cells_per_population": 4,
+      "expected_per_cell_per_population": 1168.0,
+      "total_scored": 9344,
+      "expected_total_preparations": 18688,
+      "contrast": 0.051776695296636865,
+      "variance_factor": 0.453125,
+      "mean_by_population": [
+        0.6767766952966369,
+        0.625
+      ],
+      "theoretical_support": [
+        [
+          [
+            0.0,
+            0.32322330470336313
+          ],
+          [
+            1.0,
+            0.6767766952966369
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.375
+          ],
+          [
+            1.0,
+            0.625
+          ]
+        ]
+      ],
+      "power_mc": 0.9677,
+      "power_mc_cp95": [
+        0.9661129398123703,
+        0.9692324529998093
+      ]
+    },
+    {
+      "id": "hard_early_late_g_half",
+      "unit": "one independent preparation per arm with random task",
+      "design": "independent_equal_arms",
+      "count_per_population": 3904,
+      "n_wald": 1665,
+      "n_bound_pre_cushion": 3087,
+      "declared_score_limits": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "one_sided_radius": 0.03683952992088821,
+      "cells_per_population": 8,
+      "expected_per_cell_per_population": 488.0,
+      "total_scored": 7808,
+      "expected_total_preparations": 7808,
+      "contrast": 0.05480589839889616,
+      "variance_factor": 0.3359375,
+      "mean_by_population": [
+        0.8125,
+        0.7576941016011038
+      ],
+      "theoretical_support": [
+        [
+          [
+            0.0,
+            0.1875
+          ],
+          [
+            1.0,
+            0.8125
+          ]
+        ],
+        [
+          [
+            0.0,
+            0.24230589839889616
+          ],
+          [
+            1.0,
+            0.7576941016011038
+          ]
+        ]
+      ],
+      "power_mc": 0.97348,
+      "power_mc_cp95": [
+        0.9720338525767187,
+        0.9748708186447433
+      ]
+    },
+    {
+      "id": "duplicated_referee",
+      "unit": "one paired triplet (D,B1,B2)",
+      "design": "paired",
+      "count_per_population": 256,
+      "n_wald": 30,
+      "n_bound_pre_cushion": 70,
+      "declared_score_limits": [
+        [
+          0,
+          0.75
+        ]
+      ],
+      "one_sided_radius": 0.07629485768994043,
+      "cells_per_population": 8,
+      "expected_per_cell_per_population": 32.0,
+      "total_scored": 256,
+      "expected_total_preparations": 256,
+      "contrast": 0.1875,
+      "variance_factor": 0.0703125,
+      "mean_by_population": [
+        0.1875
+      ],
+      "theoretical_support": [
+        [
+          [
+            0.0,
+            0.625
+          ],
+          [
+            0.25,
+            0.09375
+          ],
+          [
+            0.5,
+            0.1875
+          ],
+          [
+            0.75,
+            0.09375
+          ]
+        ]
+      ],
+      "power_mc": 1.0,
+      "power_mc_cp95": [
+        0.9999262251324171,
+        1.0
+      ]
+    },
+    {
+      "id": "switching",
+      "unit": "one independent two-stream trajectory with late random j",
+      "design": "paired",
+      "count_per_population": 1792,
+      "n_wald": 372,
+      "n_bound_pre_cushion": 1419,
+      "declared_score_limits": [
+        [
+          -0.140625,
+          0.609375
+        ]
+      ],
+      "one_sided_radius": 0.02883674568009232,
+      "cells_per_population": 8,
+      "expected_per_cell_per_population": 224.0,
+      "total_scored": 1792,
+      "expected_total_preparations": 1792,
+      "contrast": 0.0390625,
+      "variance_factor": 0.03814697265625,
+      "mean_by_population": [
+        0.0390625
+      ],
+      "theoretical_support": [
+        [
+          [
+            -0.140625,
+            0.15625
+          ],
+          [
+            -0.015625,
+            0.21875
+          ],
+          [
+            0.0,
+            0.5
+          ],
+          [
+            0.234375,
+            0.03125
+          ],
+          [
+            0.609375,
+            0.09375
+          ]
+        ]
+      ],
+      "power_mc": 0.98784,
+      "power_mc_cp95": [
+        0.9868404829765826,
+        0.9887822646749634
+      ]
+    }
+  ],
+  "reliability": {
+    "family_alpha": 0.005,
+    "family_size": 28,
+    "individual_two_sided_alpha": 0.00017857142857142857,
+    "equivalence_margin": 0.05,
+    "minimum_realized_cell_count": 4000,
+    "fixed_trials_per_board": 40000,
+    "fixed_total_trials": 80000,
+    "ideal_min_cell_probability": 0.125,
+    "union_bound_probability_any_under_min": 1.0272161395827157e-53,
+    "exact_reference_pass_prob_at_half": 0.9900499225547132,
+    "exact_reference_pass_prob_at_quarter": 0.9994701051088559,
+    "opposite_endpoint_false_pass": 1.3225489505838366e-296,
+    "cp_example_3000_of_4000": [
+      0.7236283688519614,
+      0.7751525892844411
+    ]
+  }
+}

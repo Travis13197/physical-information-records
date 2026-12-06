@@ -1,0 +1,6 @@
+inputs,visibility_vector,carrier,forecast_only,separate_readouts_exact,common_dial_exact
+2,4/5;1/5,classical_bit,4/425,4/125,1/25
+2,4/5;1/5,qubit,4/425,4/425,1/25
+2,1/2;1/2,either,1/32,1/32,1/16
+3,1/2;1/2;1/2,classical_bit,1/24,3/64,3/16
+3,1/2;1/2;1/2,qubit,1/24,1/24,1/8

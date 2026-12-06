@@ -1,0 +1,10 @@
+## Key insights
+
+- **An observer creates a record with a history.** A copy of a fading photographic plate can give a better measurement of a star’s position than the original. Establishing that the image came from last night’s exposure still takes evidence of how the light reached the plate.
+- **A perfect sample can come from an imperfect witness.** In a two-input-bit model, a reader with one stored bit can generate a sample with the correct odds for every input and query. Its best forecast of an external event drawn on that trial with fresh noise conditional on the input and query still incurs **1/32 more mean squared loss** than a forecast based on both inputs.
+- **What survives depends on what the next observer can measure.** In a model of Schrödinger’s cat, ten faithful pointer copies convey the same branch reading. Distinguishing a coherent preparation from a mixture requires a phase-sensitive measurement. Reading more copies of the pointer cannot supply it.
+- **How a bit was written can change the work of erasing it.** In the one-bit example, the external event and the reader’s generated sample have the same probabilities for every preparation but different correlations with the stored record. With the same side information and reversible isothermal controls, erasing the external event bit requires about **$0.28117,k_{mathrm B}T$** more work on average, where $k_{mathrm B}$ is Boltzmann’s constant and $T$ is the bath temperature.
+
+## About the paper
+
+What does a second astronomer acquire by copying a plate that recorded starlight? This theoretical Perspective asks how an interaction creates a physical record and how that record can serve as evidence after contact with the source ends. It distinguishes the uncertainty of a reading from what the reading reveals about its source, derives an exact trade-off between sampling and forecasting with one finite classical memory, and examines its implications for a quantum pointer and a thermal probe. Copying an image allows another observer to measure it. An independent exposure gives that observer a chance to detect an error every copy would faithfully preserve.
